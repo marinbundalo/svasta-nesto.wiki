@@ -1,6 +1,7 @@
 Welcome to Marin Bundalo svasta-nesto !
 
 * [PHP VJEŽBA1](http://alphabet4web.com/VJEZBA2/phpvjezba/phpvjezba2.html)
+* [PHP VJEŽBA3](http://alphabet4web.com/VJEZBA2/phpvjezba/phpvjezba3.html)
 * [web stranica - vježba](http://alphabet4web.com/)
 * [web stranica - vježba 2](http://selidbe-slavonija.com/)
 * [web stranica - vježba 3](https://sites.google.com/site/marinbundalo/)
