@@ -7,4 +7,4 @@ Welcome to Marin Bundalo svasta-nesto !
 * [anketa - vježba](https://docs.google.com/forms/d/1T0-Xhl_YjApLvXOx6U7AkjumCK2q9UYZQpqP_uwgFqo/edit)
 * [anketa - vježba 2](https://docs.google.com/forms/d/1rie32Ua4jeG03ME0Zaz495a6Ll8DiajCaeb_QKXxAtM/edit?usp=sharing)
 * [HTML5 - VJEŽBA](http://alphabet4web.com/vjezba1/mojastranica.html)
-* [PHP_MVC_VJEŽBE}(https://drive.google.com/drive/folders/0B1EFPsKAdgnWRXBrSW4yblBrRWs?usp=sharing)
+* [PHP_MVC_VJEŽBE](https://drive.google.com/drive/folders/0B1EFPsKAdgnWRXBrSW4yblBrRWs?usp=sharing)
